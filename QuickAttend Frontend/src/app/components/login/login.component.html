@@ -1,0 +1,85 @@
+<app-header></app-header>
+<!-- Login 9 - Bootstrap Brain Component -->
+<section class="bg-primary py-3 py-md-5 py-xl-8">
+  <div class="container">
+    <div class="row gy-4 align-items-center">
+      <div class="col-12 col-md-6 col-xl-7">
+        <div class="d-flex justify-content-center text-bg-primary">
+          <div class="col-12 col-xl-9">
+
+            <br>
+            <br>
+            <br>
+            <br>
+            <h2 class="animated-text display-6 font-weight-bold">Welcome To Quick Attend</h2>
+
+            <hr class="border border-white mb-4">
+            <h2 class="h1 mb-4">Attendance Like Never Before...</h2>
+            <p class="lead mb-5">Transform your attendance process into a seamless experience. No more headaches, just smooth sailing!</p>
+            <h4 > &#10004; Track Attendance Effortlessly</h4>
+            <h4  > &#10004; Simple Interface</h4>
+            <h4  > &#10004; Always Accurate</h4>
+
+
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-xl-5 mx-auto">
+        <div class="card border-0 rounded-4 shadow-lg">
+          <div class="card-body p-4 p-md-5">
+            <div class="mb-4 text-center">
+              <h3 class="fw-bold">Sign In</h3>
+              <h5 class="text-muted">Welcome back! Please sign in to continue.</h5>
+            </div>
+            <form (ngSubmit)="login()" novalidate>
+              <div class="row gy-4">
+                <div class="col-12">
+                  <label for="username" class="form-label fw-semibold">Username</label>
+                  <div class="input-group">
+
+                    <input
+                      type="text"
+                      [(ngModel)]="username"
+                      class="form-control border-0 shadow-sm"
+                      name="username"
+                      id="username"
+                      placeholder="Enter Username"
+                      class="form-control border-success"
+                      required>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <label for="password" class="form-label fw-semibold">Password</label>
+                  <div class="input-group">
+
+                    <input
+                      type="password"
+                      [(ngModel)]="password"
+                      class="form-control border-0 shadow-sm"
+                      name="password"
+                      id="password"
+                      placeholder="Enter Password"
+                      class="form-control border-success"
+                      required>
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="d-grid">
+                    <button class="btn btn-primary btn-lg rounded-pill shadow" type="submit">
+                      <i class="bi bi-box-arrow-in-right"></i> Log In
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+      </div>
+    </div>
+
+</section>
+
